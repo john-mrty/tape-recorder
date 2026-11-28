@@ -2,7 +2,7 @@
 
 Tape is a macOS menu bar app that records meetings and turns them into Markdown or plain-text files on your Mac. I built it to make recording feel like pressing a button on a physical tape recorder. The reel turns as you record, and the display shows elapsed time or counts down to the end of a timed recording.
 
-[![Tape’s silver reel and recording controls in the macOS menu bar popover](docs/media/tape-demo.jpg)](https://raw.githubusercontent.com/john-mrty/tape-recorder/main/docs/media/tape-demo.mp4)
+[![Animated demo of the Tape recorder menu bar app](docs/media/tape-demo.gif)](https://raw.githubusercontent.com/john-mrty/tape-recorder/main/docs/media/tape-demo.mp4)
 
 [Watch the 29-second demo](https://raw.githubusercontent.com/john-mrty/tape-recorder/main/docs/media/tape-demo.mp4)
 
